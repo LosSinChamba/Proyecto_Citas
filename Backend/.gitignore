@@ -1,0 +1,48 @@
+# Entornos virtuales de Python
+env/
+venv/
+.venv/
+ENV/
+
+# Archivos compilados y cachés de Python
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+
+# Configuración local y secretos
+.env
+.env.*
+!.env.example
+!.env.template
+*.secret
+
+# Bases de datos locales
+*.sqlite3
+*.sqlite3-journal
+*.db
+
+# Archivos generados por Django
+/staticfiles/
+/media/
+
+# Logs, pruebas y herramientas de calidad
+*.log
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.tox/
+.nox/
+.coverage
+coverage.xml
+htmlcov/
+
+# Paquetes generados
+build/
+dist/
+
+# Configuración de IDE y archivos del sistema operativo
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
